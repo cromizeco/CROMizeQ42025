@@ -2,6 +2,26 @@ import { NextResponse } from "next/server"
 import type { NextRequest } from "next/server"
 
 const redirectMap: Record<string, string> = {
+  // Legacy Cromize URLs
+  "/pages/free-design": "/contact",
+  "/products/audit": "/landing-page-design",
+  "/products/landing": "/landing-page-design",
+
+  // Policy redirects
+  "/policies/refund-policy": "/refund-policy",
+  "/policies/privacy-policy": "/privacy-policy",
+  "/policies/terms-of-service": "/terms-of-service",
+
+  // Common variations
+  "/free-audit": "/contact",
+  "/audit": "/contact",
+  "/cro-audit": "/contact",
+
+  // Service redirects
+  "/services/cro": "/ongoing-cro",
+  "/services/landing-pages": "/landing-page-design",
+  "/services": "/#pricing",
+
   // Blog redirects
   "/blog": "/",
   "/blogs/news": "/",
@@ -9,17 +29,14 @@ const redirectMap: Record<string, string> = {
   "/blog/mastering-ecommerce-cro-tips-and-tricks-ecommerce": "/",
   "/blogs/news/conversion-rate-optimization-cro-hack-for-ecommerce-brand": "/",
 
-  // Product/Service redirects
-  "/products/audit": "/landing-page-design",
-  "/products/landing": "/landing-page-design",
+  // Product/Service redirects (existing)
   "/collections/all/products/audit": "/landing-page-design",
   "/collections/all/products/landing": "/landing-page-design",
   "/collections/vendors/products/audit": "/landing-page-design",
-  "/pages/free-design": "/landing-page-design",
   "/pages/try-free-audit": "/landing-page-design",
 
   // Page redirects
-  "/pages/about-us": "/About",
+  "/pages/about-us": "/about",
   "/pages/contact-us": "/contact",
   "/pages/book-a-call": "/contact",
   "/pages/refund-policy": "/refund-policy",
@@ -54,6 +71,11 @@ const redirectMap: Record<string, string> = {
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
 
+  if (pathname.startsWith("/cromize.com/")) {
+    const newPath = pathname.replace("/cromize.com", "")
+    return NextResponse.redirect(new URL(newPath || "/", request.url), 301)
+  }
+
   if (redirectMap[pathname]) {
     const redirectUrl = new URL(redirectMap[pathname], request.url)
     return NextResponse.redirect(redirectUrl, 301)
@@ -67,6 +89,10 @@ export function middleware(request: NextRequest) {
   // Handle atom feeds
   if (pathname.endsWith(".atom")) {
     return NextResponse.redirect(new URL("/sitemap.xml", request.url), 301)
+  }
+
+  if (pathname === "/#faqs") {
+    return NextResponse.redirect(new URL("/#faq", request.url), 301)
   }
 
   // Only check admin routes, not the login page
