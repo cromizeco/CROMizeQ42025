@@ -2,7 +2,11 @@
 import { useState } from "react"
 import Image from "next/image"
 
-export function LogoMarquee() {
+interface LogoMarqueeProps {
+  showTitle?: boolean
+}
+
+export function LogoMarquee({ showTitle = true }: LogoMarqueeProps) {
   const [pausedRow, setPausedRow] = useState<string | null>(null)
 
   const logos = [
@@ -77,6 +81,18 @@ export function LogoMarquee() {
   return (
     <section className="text-white py-12 sm:py-16 overflow-hidden">
       <div className="container mx-auto px-4">
+        {showTitle && (
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 leading-tight text-balance">
+              Trusted by 180+ Fast-Growth Brands
+            </h2>
+            <p className="text-gray-300 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed text-pretty">
+              Join hundreds of successful ecommerce brands who've boosted their conversions with our proven CRO
+              strategies.
+            </p>
+          </div>
+        )}
+
         {/* Logo Marquee */}
         <div className="relative">
           {/* First Row - Scrolling Right */}
