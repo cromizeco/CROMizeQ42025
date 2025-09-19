@@ -77,13 +77,6 @@ export function LogoMarquee() {
   return (
     <section className="text-white py-12 sm:py-16 overflow-hidden">
       <div className="container mx-auto px-4">
-        {/* Header */}
-        <div className="text-center mb-12">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading text-white leading-[1.1] mb-6 tracking-[-0.02em] text-balance">
-            Trusted By Fast-Growth Brands
-          </h2>
-        </div>
-
         {/* Logo Marquee */}
         <div className="relative">
           {/* First Row - Scrolling Right */}

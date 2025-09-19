@@ -2,8 +2,8 @@
 
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
-import { Menu, Palette, TrendingUp, FileText, Star, HelpCircle } from "lucide-react"
+import { Sheet, SheetContent, SheetTrigger, SheetClose } from "@/components/ui/sheet"
+import { Menu, Palette, TrendingUp, FileText, Star, HelpCircle, X } from "lucide-react"
 import Image from "next/image"
 import { usePathname } from "next/navigation"
 
@@ -14,7 +14,7 @@ export function SiteHeader() {
     { href: "/landing-page-design", label: "Landing Page", icon: Palette },
     { href: "/ongoing-cro", label: "Ongoing CRO", icon: TrendingUp },
     {
-      href: pathname === "/landing-page-design" ? "#case-studies" : "/#case-studies",
+      href: pathname === "/landing-page-design" ? "#case-studies" : "/#features",
       label: "Case Studies",
       icon: FileText,
     },
@@ -70,9 +70,7 @@ export function SiteHeader() {
                          hover:shadow-lg hover:scale-[1.02]
                          transition-all duration-200"
             >
-              <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                Book a Call
-              </a>
+              <a href="/call">Book a Call</a>
             </Button>
           </div>
 
@@ -92,35 +90,48 @@ export function SiteHeader() {
                 side="right"
                 className="bg-black/95 backdrop-blur-xl border-white/20 p-0 w-64 flex flex-col rounded-l-lg"
               >
-                <div className="flex items-center gap-3 px-4 py-4 border-b border-white/20">
-                  <div className="w-6 h-6 flex items-center justify-center">
-                    <Image
-                      src="/cromize-logo-white.svg"
-                      alt="Cromize CRO Agency logo"
-                      width={24}
-                      height={24}
-                      className="w-full h-full"
-                    />
+                <div className="flex items-center justify-between px-4 py-4 border-b border-white/20">
+                  <div className="flex items-center gap-3">
+                    <div className="w-6 h-6 flex items-center justify-center">
+                      <Image
+                        src="/cromize-logo-white.svg"
+                        alt="Cromize CRO Agency logo"
+                        width={24}
+                        height={24}
+                        className="w-full h-full"
+                      />
+                    </div>
+                    <span className="text-lg font-heading text-white tracking-wider">
+                      <span className="font-bold text-white">CRO</span>
+                      <span className="font-normal">MIZE</span>
+                    </span>
                   </div>
-                  <span className="text-lg font-heading text-white tracking-wider">
-                    <span className="font-bold text-white">CRO</span>
-                    <span className="font-normal">MIZE</span>
-                  </span>
+                  <SheetClose asChild>
+                    <Button
+                      variant="outline"
+                      size="icon"
+                      className="border-white/20 bg-black/60 text-white hover:bg-black/80 rounded-lg"
+                    >
+                      <X className="h-5 w-5" />
+                      <span className="sr-only">Close menu</span>
+                    </Button>
+                  </SheetClose>
                 </div>
 
                 <nav className="flex flex-col gap-1 mt-2 text-white/90 font-body">
                   {links.map((l) => (
-                    <Link
-                      key={l.href}
-                      href={l.href}
-                      className="flex items-center gap-3 px-4 py-3 hover:bg-white/10 hover:text-[#FCB218] transition-colors"
-                      style={{ letterSpacing: "0.02em" }}
-                    >
-                      <span className="inline-flex items-center justify-center w-5 h-5 text-white/70">
-                        <l.icon className="h-4 w-4" />
-                      </span>
-                      <span className="text-sm font-normal">{l.label}</span>
-                    </Link>
+                    <SheetClose asChild key={l.href}>
+                      <Link
+                        href={l.href}
+                        className="flex items-center gap-3 px-4 py-3 hover:bg-white/10 hover:text-[#FCB218] transition-colors"
+                        style={{ letterSpacing: "0.02em" }}
+                      >
+                        <span className="inline-flex items-center justify-center w-5 h-5 text-white/70">
+                          <l.icon className="h-4 w-4" />
+                        </span>
+                        <span className="text-sm font-normal">{l.label}</span>
+                      </Link>
+                    </SheetClose>
                   ))}
                 </nav>
 
@@ -131,9 +142,7 @@ export function SiteHeader() {
                                hover:shadow-lg hover:scale-[1.02]
                                transition-all duration-200"
                   >
-                    <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                      Book a Call
-                    </a>
+                    <a href="/call">Book a Call</a>
                   </Button>
 
                   <div className="bg-white/5 rounded-lg p-3 border border-white/10">

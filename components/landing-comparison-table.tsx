@@ -107,9 +107,7 @@ export function LandingComparisonTable() {
               <div className="text-center">
                 <p className="text-white mb-4">Ready to see the Cromize difference?</p>
                 <a
-                  href="https://calendly.com/cromize/30min"
-                  target="_blank"
-                  rel="nofollow noopener noreferrer"
+                  href="/call"
                   className="inline-block bg-[#fcb218] hover:bg-[#fcb218]/90 text-black font-semibold px-8 py-4 rounded-xl transition-colors"
                 >
                   Book Your Strategy Call

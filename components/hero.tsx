@@ -5,9 +5,7 @@ import { Star } from "lucide-react"
 export function Hero() {
   const buttonNew = (
     <Button asChild className="cromize-button font-button text-xl px-12 py-6 h-auto rounded-lg">
-      <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-        Book a Free Call
-      </a>
+      <a href="/call">Book a Free Call</a>
     </Button>
   )
 

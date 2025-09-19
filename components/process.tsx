@@ -132,9 +132,7 @@ export function Process() {
 
       <div className="text-center mt-12">
         <Button asChild className="cromize-button font-button px-8 py-4 text-lg">
-          <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-            Get My Free Store Teardown
-          </a>
+          <a href="/call">Get My Free Store Teardown</a>
         </Button>
       </div>
 

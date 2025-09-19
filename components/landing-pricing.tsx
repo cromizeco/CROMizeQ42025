@@ -11,7 +11,6 @@ export function LandingPricing() {
     "5-day delivery",
     "Additional pages at $1,400 each",
   ]
-  // </CHANGE>
 
   return (
     <section id="pricing" className="py-24 bg-black">
@@ -52,9 +51,7 @@ export function LandingPricing() {
               size="lg"
               className="w-full bg-yellow-400 text-black hover:bg-yellow-300 font-semibold py-4"
             >
-              <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                Book a Call →
-              </a>
+              <a href="/call">Book a Call →</a>
             </Button>
           </div>
         </div>

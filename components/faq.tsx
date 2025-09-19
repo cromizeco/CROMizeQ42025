@@ -110,9 +110,7 @@ export function FAQ({
             conversions.
           </p>
           <Button asChild className="cromize-button font-button px-20 py-8 text-xl rounded-lg text-black">
-            <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-              Get Your CRO Audit
-            </a>
+            <a href="/call">Get Your CRO Audit</a>
           </Button>
         </div>
       </div>

@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     siteName: "Cromize",
     images: [
       {
-        url: "/landing-page-og.jpg",
+        url: "/cromize-og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Cromize Landing Page Design Services",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: "Landing Page Design for Shopify & Ecommerce | Cromize",
     description:
       "Custom-built landing pages that turn ad clicks into actual sales. Strategy, copy, design, and dev — all done in 6 days.",
-    images: ["/landing-page-og.jpg"],
+    images: ["/cromize-og-image.jpg"],
     creator: "@cromizeco",
   },
   alternates: {

@@ -102,9 +102,7 @@ export function OngoingCROFAQ() {
             optimization can scale your business.
           </p>
           <Button asChild className="cromize-button font-button px-16 py-6 text-xl rounded-lg">
-            <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-              Start Ongoing CRO
-            </a>
+            <a href="/call">Start Ongoing CRO</a>
           </Button>
         </div>
       </div>

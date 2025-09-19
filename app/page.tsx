@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     siteName: "Cromize",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/cromize-og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Cromize - CRO Agency for Ecommerce",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Cromize | #1 CRO Agency for Shopify & Ecommerce Stores",
     description: "Boost your ecommerce conversions with Cromize's expert CRO strategies. Get 20-40% more sales.",
-    images: ["/og-image.jpg"],
+    images: ["/cromize-og-image.jpg"],
     creator: "@cromizeco",
   },
   alternates: {
@@ -238,6 +238,7 @@ export default function Page() {
         <Comparison />
         <Reviews />
         <FAQ />
+
         <AppverseFooter />
       </main>
 

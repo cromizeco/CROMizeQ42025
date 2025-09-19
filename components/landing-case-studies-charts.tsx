@@ -23,7 +23,7 @@ export function LandingCaseStudiesCharts() {
   ]
 
   return (
-    <section className="py-16 sm:py-24">
+    <section id="case-studies" className="py-16 sm:py-24">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading text-white leading-[1.1] mb-6 tracking-[-0.02em] text-balance">

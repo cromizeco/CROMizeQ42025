@@ -216,9 +216,7 @@ export function LandingROICalculator() {
             </div>
 
             <a
-              href="https://calendly.com/cromize/30min"
-              target="_blank"
-              rel="nofollow noopener noreferrer"
+              href="/call"
               className="inline-block bg-[#fcb218] hover:bg-[#fcb218]/90 text-black font-semibold px-8 py-5 rounded-xl transition-all duration-300 transform hover:scale-105"
             >
               Get Your Landing Page Built →

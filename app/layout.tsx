@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     siteName: "Cromize",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/cromize-og-image.jpg",
         width: 1200,
         height: 630,
         alt: "Cromize CRO Agency - Boost Your Shopify Conversions",
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     title: "Cromize | #1 CRO Agency for Shopify & Ecommerce - Boost Conversions by 47%",
     description:
       "Increase your Shopify store conversions by 30-50% with Cromize's proven CRO strategies. Expert conversion rate optimization for 6-8 figure ecommerce brands.",
-    images: ["/og-image.jpg"],
+    images: ["/cromize-og-image.jpg"],
     creator: "@cromizeco",
   },
   robots: {

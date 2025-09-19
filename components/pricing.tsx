@@ -283,9 +283,7 @@ export function Pricing() {
 
         <div className="text-center mt-8">
           <Button asChild className="cromize-button font-button px-12 py-6 text-lg rounded-lg">
-            <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-              Book a Call
-            </a>
+            <a href="/call">Book a Call</a>
           </Button>
         </div>
       </div>

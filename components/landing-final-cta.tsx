@@ -11,9 +11,7 @@ export function LandingFinalCTA() {
           Let's build a landing page that makes your ad spend actually pay off.
         </p>
         <Button asChild size="lg" className="bg-yellow-400 text-black hover:bg-yellow-300 font-semibold px-8 py-4">
-          <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-            Book Your Free Teardown Call →
-          </a>
+          <a href="/call">Book Your Free Teardown Call →</a>
         </Button>
       </div>
     </section>

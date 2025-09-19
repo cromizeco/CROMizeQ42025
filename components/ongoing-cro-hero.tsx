@@ -28,9 +28,7 @@ export function OngoingCROHero() {
           </p>
           <div className="mt-6">
             <Button asChild className="cromize-button font-button text-xl px-12 py-6 h-auto rounded-lg">
-              <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                Start Ongoing CRO
-              </a>
+              <a href="/call">Start Ongoing CRO</a>
             </Button>
           </div>
 

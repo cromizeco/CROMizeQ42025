@@ -6,7 +6,8 @@ import { Card } from "@/components/ui/card"
 import { Instagram, Twitter, Youtube, Linkedin } from "lucide-react"
 import LazyVideo from "./lazy-video"
 import Image from "next/image"
-import { Button } from "@/components/ui/button" // Fixed import to use named export instead of default
+import { Button } from "@/components/ui/button"
+import { usePathname } from "next/navigation"
 
 interface FooterContent {
   tagline: string
@@ -21,6 +22,7 @@ const defaultContent: FooterContent = {
 
 export function AppverseFooter() {
   const [content, setContent] = useState<FooterContent>(defaultContent)
+  const pathname = usePathname()
 
   useEffect(() => {
     // Load content from localStorage
@@ -97,9 +99,7 @@ export function AppverseFooter() {
                   We'll tear down your current store, show hidden leaks, and outline quick wins — no fluff.
                 </p>
                 <Button asChild className="cromize-button font-button px-12 py-5 text-xl">
-                  <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                    Book My Free Landing Page Audit
-                  </a>
+                  <a href="/call">Book My Free Landing Page Audit</a>
                 </Button>
               </div>
             </div>
@@ -164,28 +164,20 @@ export function AppverseFooter() {
                   { name: "Home", href: "/" },
                   { name: "About", href: "/about" },
                   { name: "Contact", href: "/contact" },
+                  { name: "Book a Call", href: "/call" },
                   { name: "Landing Page Design", href: "/landing-page-design" },
                   { name: "Shopify Ongoing CRO", href: "/ongoing-cro" },
                   {
                     name: "FAQ",
-                    href:
-                      typeof window !== "undefined" && window.location.pathname === "/landing-page-design"
-                        ? "#faq"
-                        : "/#faq",
+                    href: pathname === "/landing-page-design" ? "#faq" : "/#faq",
                   },
                   {
                     name: "Reviews",
-                    href:
-                      typeof window !== "undefined" && window.location.pathname === "/landing-page-design"
-                        ? "#reviews"
-                        : "/#reviews",
+                    href: pathname === "/landing-page-design" ? "#reviews" : "/#reviews",
                   },
                   {
                     name: "Case Studies",
-                    href:
-                      typeof window !== "undefined" && window.location.pathname === "/landing-page-design"
-                        ? "#case-studies"
-                        : "/#case-studies",
+                    href: pathname === "/landing-page-design" ? "#case-studies" : "/#features",
                   },
                 ].map((item) => (
                   <li key={item.name}>

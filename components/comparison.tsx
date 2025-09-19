@@ -117,9 +117,7 @@ export function Comparison() {
         <div className="text-center mt-8">
           <p className="text-white/80 text-sm mb-4">Ready to see the difference?</p>
           <a
-            href="https://calendly.com/cromize/30min"
-            target="_blank"
-            rel="nofollow noopener noreferrer"
+            href="/call"
             className="inline-block bg-[#fcb218] hover:bg-[#fcb218]/90 text-black font-semibold px-6 py-3 rounded-lg transition-colors duration-200"
           >
             Get Your Free Audit

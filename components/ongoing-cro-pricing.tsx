@@ -66,9 +66,7 @@ export function OngoingCROPricing() {
               </div>
 
               <Button asChild className="cromize-button font-button w-full py-3 mt-4">
-                <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                  Start Ongoing CRO
-                </a>
+                <a href="/call">Start Ongoing CRO</a>
               </Button>
 
               <div className="mt-6">
@@ -93,9 +91,7 @@ export function OngoingCROPricing() {
 
         <div className="text-center mt-8">
           <Button asChild className="cromize-button font-button px-12 py-6 text-lg rounded-lg">
-            <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-              Book a Call
-            </a>
+            <a href="/call">Book a Call</a>
           </Button>
         </div>
       </div>

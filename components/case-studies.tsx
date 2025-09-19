@@ -73,10 +73,7 @@ export function CaseStudies() {
                 Get a personalized 15-min teardown video, 30-page PDF with actionable insights, and quick-win checklist
                 you can implement in under 24 hours.
               </p>
-              <Button
-                className="cromize-button font-button px-6 py-2"
-                onClick={() => window.open("https://calendly.com/cromize/strategy-call", "_blank")}
-              >
+              <Button className="cromize-button font-button px-6 py-2" onClick={() => window.open("/call", "_self")}>
                 Book a Call
               </Button>
             </div>
@@ -136,10 +133,7 @@ export function CaseStudies() {
                 Monthly optimization sprints with detailed reports, A/B test results, and strategic recommendations for
                 continuous growth.
               </p>
-              <Button
-                className="cromize-button font-button px-6 py-2"
-                onClick={() => window.open("https://calendly.com/cromize/strategy-call", "_blank")}
-              >
+              <Button className="cromize-button font-button px-6 py-2" onClick={() => window.open("/call", "_self")}>
                 Book a Call
               </Button>
             </div>

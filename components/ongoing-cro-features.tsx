@@ -86,9 +86,7 @@ export function OngoingCROFeatures() {
             </ul>
             <div className="mt-6">
               <Button asChild className="cromize-button font-button w-full py-3">
-                <a href="https://calendly.com/cromize/30min" target="_blank" rel="nofollow noopener noreferrer">
-                  Start Ongoing CRO
-                </a>
+                <a href="/call">Start Ongoing CRO</a>
               </Button>
             </div>
           </CardContent>
