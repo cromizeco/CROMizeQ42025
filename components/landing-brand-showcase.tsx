@@ -2,167 +2,96 @@
 import { useState } from "react"
 
 export function LandingBrandShowcase() {
-  const [activeTab, setActiveTab] = useState("plantmade")
+  const [activeTab, setActiveTab] = useState("malie")
 
   const brands = [
     {
-      id: "plantmade",
-      name: "Plantmade",
-      industry: "Hair Care",
+      id: "malie",
+      name: "Malie",
+      industry: "Fashion",
       color: "from-green-600 to-green-800",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Malie%20Official.png-RVkLLIpo82n1VNr5M3sAydXmag1gSO.jpeg",
     },
     {
-      id: "luxetech",
-      name: "LuxeTech",
-      industry: "Electronics",
-      color: "from-blue-600 to-blue-800",
+      id: "quirkies",
+      name: "Quirkies",
+      industry: "Street Wear",
+      color: "from-gray-700 to-gray-900",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Querkies%20Homepage%20Design.png-2cJslNeHudYwlov4Ron604skcTh8UJ.jpeg",
     },
     {
-      id: "zenfit",
-      name: "ZenFit",
-      industry: "Fitness",
-      color: "from-purple-600 to-purple-800",
-    },
-    {
-      id: "artisan",
-      name: "Artisan Co",
-      industry: "Home Decor",
+      id: "alphasole",
+      name: "Alpha Sole",
+      industry: "Footwear",
       color: "from-orange-600 to-orange-800",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/AlphaSole%20Design-qv4RBKlbb66txDidYABMqPnqvoehIo.png",
     },
     {
-      id: "mindful",
-      name: "Mindful",
-      industry: "Wellness",
-      color: "from-teal-600 to-teal-800",
+      id: "supple",
+      name: "Supple",
+      industry: "Skin Care",
+      color: "from-green-500 to-green-700",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Supple%20Design-OifHJgbSNgnCtmCOE6dbjTV8ZuNb5P.png",
     },
     {
-      id: "velocity",
-      name: "Velocity",
-      industry: "Sports",
-      color: "from-red-600 to-red-800",
+      id: "h2colo",
+      name: "H2Colo",
+      industry: "Beverages",
+      color: "from-blue-500 to-green-500",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/H2coco%20Revamp%20Homepage-pHHYFHxxADQJ8vQvTD878piDNaHhxO.png",
+    },
+    {
+      id: "voight",
+      name: "Voight",
+      industry: "Inner Wear",
+      color: "from-pink-500 to-pink-700",
+      image:
+        "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Voight%20Design.png-D0YqBfkJeCTJoC3nvEUW6r0pYD1wG6.jpeg",
     },
   ]
 
   const renderBrandContent = (brandId: string) => {
-    const brandData = {
-      plantmade: {
-        headline: "8 Reasons Why Thousands of Men Are Switching to The Core",
-        subheadline: "Plant-powered ingredients for healthier, stronger hair in 90 days or you don't pay",
-        cta: "Shop The Core Now",
-        rating: "4.8/5 Stars",
-        customers: "90,000+ hair-growing users",
-        features: ["Natural Ingredients", "90-Day Guarantee", "Clinically Tested"],
-        media: ["Vogue", "BuzzFeed", "The Everygirl", "Glamour"],
-      },
-      luxetech: {
-        headline: "Revolutionary Tech That Changes Everything",
-        subheadline: "Premium electronics designed for the modern lifestyle with cutting-edge innovation",
-        cta: "Discover Innovation",
-        rating: "4.9/5 Stars",
-        customers: "50,000+ tech enthusiasts",
-        features: ["Premium Design", "Latest Technology", "Lifetime Support"],
-        media: ["TechCrunch", "Wired", "The Verge", "Engadget"],
-      },
-      zenfit: {
-        headline: "Transform Your Body in 30 Days",
-        subheadline: "Science-backed fitness programs that deliver real results without the gym",
-        cta: "Start Your Journey",
-        rating: "4.7/5 Stars",
-        customers: "75,000+ fitness transformations",
-        features: ["Home Workouts", "Nutrition Plans", "Personal Coaching"],
-        media: ["Men's Health", "Shape", "Fitness", "Women's Health"],
-      },
-      artisan: {
-        headline: "Handcrafted Home Decor That Tells Your Story",
-        subheadline: "Unique pieces made by skilled artisans to transform your living space",
-        cta: "Shop Collection",
-        rating: "4.8/5 Stars",
-        customers: "25,000+ happy homes",
-        features: ["Handmade Quality", "Sustainable Materials", "Custom Options"],
-        media: ["Architectural Digest", "Elle Decor", "House Beautiful", "Better Homes"],
-      },
-      mindful: {
-        headline: "Find Your Inner Peace in Just 10 Minutes Daily",
-        subheadline: "Meditation and wellness tools backed by neuroscience for lasting mental clarity",
-        cta: "Begin Your Practice",
-        rating: "4.9/5 Stars",
-        customers: "100,000+ mindful practitioners",
-        features: ["Guided Meditation", "Sleep Stories", "Stress Relief"],
-        media: ["Psychology Today", "Mindful", "Headspace", "Calm"],
-      },
-      velocity: {
-        headline: "Gear That Gives You The Competitive Edge",
-        subheadline: "Professional-grade sports equipment trusted by athletes worldwide",
-        cta: "Gear Up Now",
-        rating: "4.8/5 Stars",
-        customers: "200,000+ athletes",
-        features: ["Pro Performance", "Durability Tested", "Athlete Approved"],
-        media: ["ESPN", "Sports Illustrated", "Runner's World", "Outside"],
-      },
-    }
-
-    const brand = brandData[brandId as keyof typeof brandData]
     const brandInfo = brands.find((b) => b.id === brandId)
 
     return (
-      <div className="bg-white rounded-2xl overflow-hidden shadow-2xl">
-        {/* Header with brand gradient */}
-        <div className={`h-4 bg-gradient-to-r ${brandInfo?.color}`}></div>
-
-        <div className="p-8">
-          {/* Brand Logo Area */}
-          <div className="text-center mb-8">
-            <div
-              className={`inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-r ${brandInfo?.color} mb-4`}
-            >
-              <span className="text-white font-bold text-xl drop-shadow-sm">{brandInfo?.name.charAt(0)}</span>
+      <div className="w-full max-w-6xl mx-auto">
+        {/* Brand Image with Scroll - Full Width */}
+        <div className="bg-white rounded-2xl overflow-hidden shadow-2xl">
+          <div className={`h-4 bg-gradient-to-r ${brandInfo?.color}`}></div>
+          <div className="p-4 sm:p-6 lg:p-8">
+            <div className="text-center mb-6">
+              <h4 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-2">{brandInfo?.name}</h4>
+              <p className="text-lg sm:text-xl text-gray-600">{brandInfo?.industry}</p>
             </div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-2">{brand.headline}</h3>
-            <p className="text-gray-600 text-lg leading-relaxed">{brand.subheadline}</p>
-          </div>
-
-          {/* CTA Button */}
-          <div className="text-center mb-8">
-            <button
-              className={`bg-gradient-to-r ${brandInfo?.color} text-white px-8 py-4 rounded-xl font-semibold text-lg hover:shadow-lg transition-all duration-300 transform hover:scale-105 shadow-md`}
-            >
-              <span className="drop-shadow-sm">{brand.cta}</span>
-            </button>
-          </div>
-
-          {/* Social Proof */}
-          <div className="flex items-center justify-center gap-4 mb-8">
-            <div className="flex text-yellow-400">
-              {[...Array(5)].map((_, i) => (
-                <span key={i}>★</span>
-              ))}
-            </div>
-            <span className="text-gray-700 font-medium">{brand.rating}</span>
-            <span className="text-gray-500">•</span>
-            <span className="text-gray-600">{brand.customers}</span>
-          </div>
-
-          {/* Features */}
-          <div className="grid grid-cols-3 gap-4 mb-8">
-            {brand.features.map((feature, index) => (
-              <div key={index} className="text-center p-4 bg-gray-50 rounded-xl">
-                <div className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-2">
-                  <span className="text-green-600 text-sm">✓</span>
-                </div>
-                <span className="text-sm font-medium text-gray-700">{feature}</span>
+            {/* Scrollable Image Container - Spacious and Full Width */}
+            <div className="relative">
+              <div
+                className="h-[500px] sm:h-[600px] lg:h-[700px] xl:h-[800px] overflow-y-auto rounded-xl border border-gray-200 scrollbar-thin scrollbar-thumb-gray-300 scrollbar-track-gray-100 hover:scrollbar-thumb-gray-400 transition-colors"
+                style={{
+                  scrollbarWidth: "thin",
+                  scrollbarColor: "#d1d5db #f3f4f6",
+                }}
+              >
+                <img
+                  src={brandInfo?.image || "/placeholder.svg"}
+                  alt={`${brandInfo?.name} landing page design - ${brandInfo?.industry} conversion optimized website showcasing premium user experience and high-converting layout`}
+                  className="w-full h-auto object-top cursor-grab active:cursor-grabbing"
+                  loading="lazy"
+                  draggable={false}
+                />
               </div>
-            ))}
-          </div>
-
-          {/* Media Mentions */}
-          <div className="border-t pt-6">
-            <p className="text-center text-gray-500 text-sm mb-4">As featured in</p>
-            <div className="flex justify-center items-center gap-6 flex-wrap">
-              {brand.media.map((outlet, index) => (
-                <div key={index} className="text-gray-400 font-medium text-sm px-3 py-1 bg-gray-50 rounded-lg">
-                  {outlet}
-                </div>
-              ))}
+              {/* Enhanced Scroll Indicator */}
+              <div className="absolute bottom-4 right-4 bg-black/80 text-white text-sm px-3 py-2 rounded-full flex items-center gap-2 backdrop-blur-sm">
+                <span>Scroll to explore</span>
+                <svg className="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+              </div>
             </div>
           </div>
         </div>
@@ -184,7 +113,7 @@ export function LandingBrandShowcase() {
         </div>
 
         <div className="mb-12">
-          <div className="flex flex-wrap justify-center gap-2 sm:gap-3 lg:gap-4 bg-black/40 border border-white/20 backdrop-blur-xl rounded-2xl p-2 max-w-5xl mx-auto">
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-3 lg:gap-4 bg-black/40 border border-white/20 backdrop-blur-xl rounded-2xl p-2 max-w-6xl mx-auto">
             {brands.map((brand) => (
               <button
                 key={brand.id}
@@ -195,15 +124,15 @@ export function LandingBrandShowcase() {
                     : "text-gray-300 hover:text-white hover:bg-white/10"
                 }`}
               >
-                <span className="block">{brand.name}</span>
-                <span className="hidden sm:block text-xs opacity-70 mt-0.5">{brand.industry}</span>
+                <span className="block font-semibold">{brand.name}</span>
+                <span className="block text-xs opacity-70 mt-0.5">{brand.industry}</span>
               </button>
             ))}
           </div>
         </div>
 
-        {/* Brand Content */}
-        <div className="max-w-5xl mx-auto">{renderBrandContent(activeTab)}</div>
+        {/* Brand Content - Full Width */}
+        <div className="w-full">{renderBrandContent(activeTab)}</div>
 
         {/* CTA Section */}
         <div className="text-center mt-16">
